@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0657-robot-return-to-origin](https://github.com/EmiliyAver/PythonMIPT/tree/master/0657-robot-return-to-origin) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1603-design-parking-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1603-design-parking-system) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/EmiliyAver/PythonMIPT/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2293-min-max-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/2293-min-max-game) |
 ## Two Pointers
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
+| [1603-design-parking-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1603-design-parking-system) |
 | [1748-sum-of-unique-elements](https://github.com/EmiliyAver/PythonMIPT/tree/master/1748-sum-of-unique-elements) |
 ## Bit Manipulation
 |  |
@@ -138,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
