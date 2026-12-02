@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1603-design-parking-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1603-design-parking-system) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/EmiliyAver/PythonMIPT/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2043-simple-bank-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/2043-simple-bank-system) |
 | [2293-min-max-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/2293-min-max-game) |
 ## Two Pointers
 |  |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/EmiliyAver/PythonMIPT/tree/master/1748-sum-of-unique-elements) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/EmiliyAver/PythonMIPT/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2032-two-out-of-three](https://github.com/EmiliyAver/PythonMIPT/tree/master/2032-two-out-of-three) |
+| [2043-simple-bank-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/2043-simple-bank-system) |
 | [2103-rings-and-rods](https://github.com/EmiliyAver/PythonMIPT/tree/master/2103-rings-and-rods) |
 ## Sorting
 |  |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/EmiliyAver/PythonMIPT/tree/master/1816-truncate-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/EmiliyAver/PythonMIPT/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2032-two-out-of-three](https://github.com/EmiliyAver/PythonMIPT/tree/master/2032-two-out-of-three) |
+| [2043-simple-bank-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/2043-simple-bank-system) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2293-min-max-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/2293-min-max-game) |
 ## Dynamic Programming
@@ -144,4 +147,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1603-design-parking-system) |
+| [2043-simple-bank-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/2043-simple-bank-system) |
 <!---LeetCode Topics End-->
