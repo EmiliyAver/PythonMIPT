@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/EmiliyAver/PythonMIPT/tree/master/0125-valid-palindrome) |
+| [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/EmiliyAver/PythonMIPT/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/EmiliyAver/PythonMIPT/tree/master/0771-jewels-and-stones) |
@@ -76,5 +78,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
+## Sliding Window
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
