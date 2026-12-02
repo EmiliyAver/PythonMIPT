@@ -10,9 +10,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/EmiliyAver/PythonMIPT/tree/master/0125-valid-palindrome) |
 | [0657-robot-return-to-origin](https://github.com/EmiliyAver/PythonMIPT/tree/master/0657-robot-return-to-origin) |
 ## Simulation
 |  |
 | ------- |
 | [0657-robot-return-to-origin](https://github.com/EmiliyAver/PythonMIPT/tree/master/0657-robot-return-to-origin) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/EmiliyAver/PythonMIPT/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
