@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1108-defanging-an-ip-address](https://github.com/EmiliyAver/PythonMIPT/tree/master/1108-defanging-an-ip-address) |
 | [1816-truncate-sentence](https://github.com/EmiliyAver/PythonMIPT/tree/master/1816-truncate-sentence) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/EmiliyAver/PythonMIPT/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/EmiliyAver/PythonMIPT/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2278-percentage-of-letter-in-string](https://github.com/EmiliyAver/PythonMIPT/tree/master/2278-percentage-of-letter-in-string) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/EmiliyAver/PythonMIPT/tree/master/0771-jewels-and-stones) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/EmiliyAver/PythonMIPT/tree/master/1935-maximum-number-of-words-you-can-type) |
 ## Sorting
 |  |
 | ------- |
