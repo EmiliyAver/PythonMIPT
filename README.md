@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/EmiliyAver/PythonMIPT/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
+| [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
 | [0657-robot-return-to-origin](https://github.com/EmiliyAver/PythonMIPT/tree/master/0657-robot-return-to-origin) |
 | [0771-jewels-and-stones](https://github.com/EmiliyAver/PythonMIPT/tree/master/0771-jewels-and-stones) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
+| [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/EmiliyAver/PythonMIPT/tree/master/0771-jewels-and-stones) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
+| [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
 | [0605-can-place-flowers](https://github.com/EmiliyAver/PythonMIPT/tree/master/0605-can-place-flowers) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/EmiliyAver/PythonMIPT/tree/master/1295-find-numbers-with-even-number-of-digits) |
