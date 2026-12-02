@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/EmiliyAver/PythonMIPT/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
 | [2469-convert-the-temperature](https://github.com/EmiliyAver/PythonMIPT/tree/master/2469-convert-the-temperature) |
 ## String
 |  |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/EmiliyAver/PythonMIPT/tree/master/0771-jewels-and-stones) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/EmiliyAver/PythonMIPT/tree/master/1935-maximum-number-of-words-you-can-type) |
 ## Sorting
 |  |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/EmiliyAver/PythonMIPT/tree/master/0605-can-place-flowers) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/EmiliyAver/PythonMIPT/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
 | [1816-truncate-sentence](https://github.com/EmiliyAver/PythonMIPT/tree/master/1816-truncate-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/EmiliyAver/PythonMIPT/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -77,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
 ## Bit Manipulation
 |  |
 | ------- |
