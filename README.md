@@ -29,4 +29,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
+## Array
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
