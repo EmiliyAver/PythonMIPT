@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/EmiliyAver/PythonMIPT/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0657-robot-return-to-origin](https://github.com/EmiliyAver/PythonMIPT/tree/master/0657-robot-return-to-origin) |
+| [1108-defanging-an-ip-address](https://github.com/EmiliyAver/PythonMIPT/tree/master/1108-defanging-an-ip-address) |
 ## Simulation
 |  |
 | ------- |
