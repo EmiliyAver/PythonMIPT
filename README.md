@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
@@ -52,12 +53,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
 ## Array
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
+| [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0605-can-place-flowers](https://github.com/EmiliyAver/PythonMIPT/tree/master/0605-can-place-flowers) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/EmiliyAver/PythonMIPT/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -84,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
 ## Bit Manipulation
@@ -115,4 +119,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/EmiliyAver/PythonMIPT/tree/master/1534-count-good-triplets) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
