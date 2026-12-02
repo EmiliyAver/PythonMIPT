@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/EmiliyAver/PythonMIPT/tree/master/1816-truncate-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/EmiliyAver/PythonMIPT/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2278-percentage-of-letter-in-string](https://github.com/EmiliyAver/PythonMIPT/tree/master/2278-percentage-of-letter-in-string) |
 ## Simulation
 |  |
 | ------- |
