@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/EmiliyAver/PythonMIPT/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0128-longest-consecutive-sequence](https://github.com/EmiliyAver/PythonMIPT/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/EmiliyAver/PythonMIPT/tree/master/0205-isomorphic-strings) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/EmiliyAver/PythonMIPT/tree/master/0011-container-with-most-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
+| [0128-longest-consecutive-sequence](https://github.com/EmiliyAver/PythonMIPT/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0229-majority-element-ii) |
 | [0435-non-overlapping-intervals](https://github.com/EmiliyAver/PythonMIPT/tree/master/0435-non-overlapping-intervals) |
@@ -171,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1603-design-parking-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1603-design-parking-system) |
 | [2043-simple-bank-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/2043-simple-bank-system) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/EmiliyAver/PythonMIPT/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
