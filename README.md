@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/EmiliyAver/PythonMIPT/tree/master/0771-jewels-and-stones) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1207-unique-number-of-occurrences](https://github.com/EmiliyAver/PythonMIPT/tree/master/1207-unique-number-of-occurrences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/EmiliyAver/PythonMIPT/tree/master/1748-sum-of-unique-elements) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/EmiliyAver/PythonMIPT/tree/master/0435-non-overlapping-intervals) |
 | [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
 | [0605-can-place-flowers](https://github.com/EmiliyAver/PythonMIPT/tree/master/0605-can-place-flowers) |
+| [1207-unique-number-of-occurrences](https://github.com/EmiliyAver/PythonMIPT/tree/master/1207-unique-number-of-occurrences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/EmiliyAver/PythonMIPT/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
