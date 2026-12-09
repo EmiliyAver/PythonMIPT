@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/EmiliyAver/PythonMIPT/tree/master/0771-jewels-and-stones) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1108-defanging-an-ip-address](https://github.com/EmiliyAver/PythonMIPT/tree/master/1108-defanging-an-ip-address) |
+| [1396-design-underground-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1396-design-underground-system) |
 | [1816-truncate-sentence](https://github.com/EmiliyAver/PythonMIPT/tree/master/1816-truncate-sentence) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/EmiliyAver/PythonMIPT/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/EmiliyAver/PythonMIPT/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1207-unique-number-of-occurrences](https://github.com/EmiliyAver/PythonMIPT/tree/master/1207-unique-number-of-occurrences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1396-design-underground-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1396-design-underground-system) |
 | [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/EmiliyAver/PythonMIPT/tree/master/1748-sum-of-unique-elements) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/EmiliyAver/PythonMIPT/tree/master/1935-maximum-number-of-words-you-can-type) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [1396-design-underground-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1396-design-underground-system) |
 | [1603-design-parking-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1603-design-parking-system) |
 | [2043-simple-bank-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/2043-simple-bank-system) |
 ## Union-Find
