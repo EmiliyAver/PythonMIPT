@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
+| [0435-non-overlapping-intervals](https://github.com/EmiliyAver/PythonMIPT/tree/master/0435-non-overlapping-intervals) |
 ## Array
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
+| [0435-non-overlapping-intervals](https://github.com/EmiliyAver/PythonMIPT/tree/master/0435-non-overlapping-intervals) |
 | [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
 | [0605-can-place-flowers](https://github.com/EmiliyAver/PythonMIPT/tree/master/0605-can-place-flowers) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/EmiliyAver/PythonMIPT/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -94,10 +96,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
+| [0435-non-overlapping-intervals](https://github.com/EmiliyAver/PythonMIPT/tree/master/0435-non-overlapping-intervals) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/EmiliyAver/PythonMIPT/tree/master/0011-container-with-most-water) |
+| [0435-non-overlapping-intervals](https://github.com/EmiliyAver/PythonMIPT/tree/master/0435-non-overlapping-intervals) |
 | [0605-can-place-flowers](https://github.com/EmiliyAver/PythonMIPT/tree/master/0605-can-place-flowers) |
 ## Matrix
 |  |
