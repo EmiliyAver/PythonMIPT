@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/EmiliyAver/PythonMIPT/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
+| [0229-majority-element-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
 | [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
 | [0435-non-overlapping-intervals](https://github.com/EmiliyAver/PythonMIPT/tree/master/0435-non-overlapping-intervals) |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0229-majority-element-ii) |
 | [0435-non-overlapping-intervals](https://github.com/EmiliyAver/PythonMIPT/tree/master/0435-non-overlapping-intervals) |
 | [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
 | [0605-can-place-flowers](https://github.com/EmiliyAver/PythonMIPT/tree/master/0605-can-place-flowers) |
@@ -112,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0229-majority-element-ii) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1512-number-of-good-pairs](https://github.com/EmiliyAver/PythonMIPT/tree/master/1512-number-of-good-pairs) |
 | [1603-design-parking-system](https://github.com/EmiliyAver/PythonMIPT/tree/master/1603-design-parking-system) |
@@ -155,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0229-majority-element-ii) |
 ## Design
 |  |
 | ------- |
