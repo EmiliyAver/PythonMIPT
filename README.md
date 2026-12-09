@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/EmiliyAver/PythonMIPT/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/EmiliyAver/PythonMIPT/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/EmiliyAver/PythonMIPT/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/EmiliyAver/PythonMIPT/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
 | [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/EmiliyAver/PythonMIPT/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/EmiliyAver/PythonMIPT/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/EmiliyAver/PythonMIPT/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/EmiliyAver/PythonMIPT/tree/master/0389-find-the-difference) |
 | [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/EmiliyAver/PythonMIPT/tree/master/0771-jewels-and-stones) |
