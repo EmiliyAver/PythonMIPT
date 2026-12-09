@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/EmiliyAver/PythonMIPT/tree/master/0011-container-with-most-water) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/EmiliyAver/PythonMIPT/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/EmiliyAver/PythonMIPT/tree/master/0344-reverse-string) |
 ## Hash Table
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/EmiliyAver/PythonMIPT/tree/master/0011-container-with-most-water) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/EmiliyAver/PythonMIPT/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/EmiliyAver/PythonMIPT/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/EmiliyAver/PythonMIPT/tree/master/0169-majority-element) |
 | [0500-keyboard-row](https://github.com/EmiliyAver/PythonMIPT/tree/master/0500-keyboard-row) |
